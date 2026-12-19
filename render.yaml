@@ -3,7 +3,7 @@ services:
     name: defense-de-la-vallee-serveur
     runtime: node
     plan: free
-    buildCommand: echo "Aucune dépendance à installer"
+    buildCommand: npm install --omit=dev
     startCommand: node server.js
     healthCheckPath: /health
     envVars:
