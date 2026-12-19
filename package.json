@@ -1,0 +1,9 @@
+{
+  "name": "defense-de-la-vallee-serveur",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Serveur multijoueur pour Défense de la vallée (salles à 6 chiffres)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
